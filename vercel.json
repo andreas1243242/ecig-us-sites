@@ -1,0 +1,69 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/index"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/sitemap.xml"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/index"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/sitemap.xml"
+    },
+    {
+      "source": "/",
+      "destination": "/buy-e-cig/index"
+    }
+  ]
+}
