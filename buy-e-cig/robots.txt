@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buy-e-cig.com/sitemap.xml
