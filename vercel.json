@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/guides/pod-pack-size-and-volume",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/guides/pod-pack-size-and-volume"
+    },
+    {
+      "source": "/guides/reading-device-model-names",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/guides/reading-device-model-names"
+    },
+    {
       "source": "/",
       "has": [
         {
