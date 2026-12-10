@@ -60,8 +60,7 @@ for shop, start, category in sources:
                 parser = Links()
                 parser.feed(res.read().decode('utf-8','replace'))
         except Exception as err:
-            print(shop, url, str(err))
-            break
+            raise SystemExit(f'Failed to read {url}: {err}') from err
         for href,(name,img) in parser.entries.items():
             dest = urljoin(url,href)
             u = urlsplit(dest)
@@ -98,9 +97,6 @@ if len(rows) < previous:
 for site in sites:
     file=Path(site)/'index.html'
     html=file.read_text()
-    old_count=html.count('class="listing"')
-    if len(rows)<old_count or len(rows)<=len(seed):
-        raise SystemExit('Incomplete source response; existing storefront retained')
     html,n=re.subn(r'<section><article class="listing".*?</section>',lambda _: '<section>'+''.join(map(card,rows))+'</section>',html,count=1,flags=re.S)
     assert n==1
     for field,col in [('Retailer',0),('Format',2)]:
