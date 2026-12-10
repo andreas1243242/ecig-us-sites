@@ -50,6 +50,7 @@ items = {row[4]: row for row in seed}
 photos = {}
 for shop, start, category in sources:
     url = start
+    found = set()
     seen = set()
     while url and url not in seen and len(seen) < 100:
         seen.add(url)
@@ -72,6 +73,7 @@ for shop, start, category in sources:
                 continue
             label = re.split(r'\s+\$|\s+Select options',name)[0].strip()[:150]
             typ = category or ('Refill' if re.search(r'pod[s]|cartridge|refill',label,re.I) else 'Vape hardware')
+            found.add(dest)
             items.setdefault(dest,[shop,label,typ,typ,dest])
             if img.startswith('https://'):
                 photos[dest]=img
@@ -79,6 +81,8 @@ for shop, start, category in sources:
         url = nxt if urlsplit(nxt).hostname==urlsplit(start).hostname else ''
         if url:
             time.sleep(1)
+    if url or not found:
+        raise SystemExit(f'Incomplete category: {start}')
     print(shop, start, 'pages',len(seen),'total entries',len(items))
 rows=list(items.values())
 def card(row):
@@ -86,7 +90,12 @@ def card(row):
     photo=photos.get(row[4])
     img = '<img loading="lazy" alt="" src="'+escape(photo,quote=True)+'">' if photo else ''
     return f'<article class="listing" data-retailer="{shop}" data-format="{kind}">{img}<small>{kind}</small><h3>{name}</h3><p>{pack} · {shop}</p><p class="quote"></p><a href="{url}" rel="external">View listing at {shop}</a></article>'
-for site in ('buy-e-cig','buy-e-cigarette'):
+sites = ('buy-e-cig','buy-e-cigarette')
+previous = max((Path(site)/'index.html').read_text().count('class="listing"') for site in sites)
+if len(rows) < previous:
+    print(f'Found {len(rows)} listings versus {previous} published. Keeping both storefronts.')
+    raise SystemExit(0)
+for site in sites:
     file=Path(site)/'index.html'
     html=file.read_text()
     old_count=html.count('class="listing"')
