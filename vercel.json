@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "destination": "/buy-e-cigarette/guides/regional-kit-packing-lists",
+      "source": "/guides/regional-kit-packing-lists",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ]
+    },
+    {
+      "destination": "/buy-e-cig/guides/battery-and-power-specifications",
+      "source": "/guides/battery-and-power-specifications",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ]
+    },
+    {
       "source": "/guides/pod-pack-size-and-volume",
       "has": [
         {
