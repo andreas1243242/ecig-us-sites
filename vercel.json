@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/guides/us-e-cigarette-disposal",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/guides/us-e-cigarette-disposal"
+    },
+    {
+      "source": "/guides/fda-marketing-authorization-explained",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/guides/fda-marketing-authorization-explained"
+    },
+    {
       "destination": "/buy-e-cigarette/guides/regional-kit-packing-lists",
       "source": "/guides/regional-kit-packing-lists",
       "has": [
