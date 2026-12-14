@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/guides/fda-registration-vs-marketing-authorization",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/guides/fda-registration-vs-marketing-authorization"
+    },
+    {
+      "source": "/guides/accidental-e-liquid-exposure-us",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/guides/accidental-e-liquid-exposure-us"
+    },
+    {
       "source": "/guides/us-e-cigarette-disposal",
       "has": [
         {
