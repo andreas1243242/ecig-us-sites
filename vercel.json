@@ -1,5 +1,95 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/buy-e-cig/guides/fda-registration-vs-marketing-authorization",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "https://www.buy-e-cig.com/guides/fda-registration-vs-marketing-authorization",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cig/guides/fda-registration-vs-marketing-authorization",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "https://www.buy-e-cig.com/guides/fda-registration-vs-marketing-authorization",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cigarette/guides/accidental-e-liquid-exposure-us",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "https://buy-e-cigarette.com/guides/accidental-e-liquid-exposure-us",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cigarette/guides/accidental-e-liquid-exposure-us",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "https://buy-e-cigarette.com/guides/accidental-e-liquid-exposure-us",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cigarette/guides/us-e-cigarette-disposal",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "https://buy-e-cigarette.com/guides/us-e-cigarette-disposal",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cigarette/guides/us-e-cigarette-disposal",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "https://buy-e-cigarette.com/guides/us-e-cigarette-disposal",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cig/guides/fda-marketing-authorization-explained",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "https://www.buy-e-cig.com/guides/fda-marketing-authorization-explained",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cig/guides/fda-marketing-authorization-explained",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "https://www.buy-e-cig.com/guides/fda-marketing-authorization-explained",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/guides/fda-registration-vs-marketing-authorization",
