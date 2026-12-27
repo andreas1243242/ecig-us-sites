@@ -2,6 +2,50 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/buy-e-cigarette/guides/pod-package-lot-codes",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "https://buy-e-cigarette.com/guides/pod-package-lot-codes",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cigarette/guides/pod-package-lot-codes",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "https://buy-e-cigarette.com/guides/pod-package-lot-codes",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cig/guides/vuse-vibe-recall-scope",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "https://www.buy-e-cig.com/guides/vuse-vibe-recall-scope",
+      "permanent": true
+    },
+    {
+      "source": "/buy-e-cig/guides/vuse-vibe-recall-scope",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "https://www.buy-e-cig.com/guides/vuse-vibe-recall-scope",
+      "permanent": true
+    },
+    {
       "source": "/buy-e-cig/guides/fda-registration-vs-marketing-authorization",
       "has": [
         {
@@ -91,6 +135,26 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/guides/pod-package-lot-codes",
+      "has": [
+        {
+          "type": "host",
+          "value": "buy-e-cigarette.com"
+        }
+      ],
+      "destination": "/buy-e-cigarette/guides/pod-package-lot-codes"
+    },
+    {
+      "source": "/guides/vuse-vibe-recall-scope",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buy-e-cig.com"
+        }
+      ],
+      "destination": "/buy-e-cig/guides/vuse-vibe-recall-scope"
+    },
     {
       "source": "/guides/fda-registration-vs-marketing-authorization",
       "has": [

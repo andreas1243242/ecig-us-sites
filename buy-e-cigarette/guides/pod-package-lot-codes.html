@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-US" data-brand="field">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to find a lot number on a pod carton | Field Notes</title>
+  <meta name="description" content="Read GS1 labels on replacement pod packaging. Separate the item number, batch and serial number from a store SKU with a two-carton example.">
+  <link rel="canonical" href="https://buy-e-cigarette.com/guides/pod-package-lot-codes">
+  <link rel="stylesheet" href="/storefront.css">
+</head>
+<body class="editorial-guide">
+  <a class="reading-skip" href="#guide-content">Skip to guide content</a>
+  <header><strong>Field Notes</strong><nav aria-label="Main"><a href="/">Home</a></nav><small>US · 21+</small></header>
+  <main class="reading" id="guide-content" tabindex="-1">
+    <article>
+      <h1>How to find a lot number on a pod carton</h1>
+<p>If a support form asks for a lot number, start with the carton in your hand. A product photo on a store page may show a different batch, even when the name and pack size match exactly.</p>
+<h2>Look for a label beside the code</h2>
+<p>Check the end flaps and the panel near the barcode for “LOT” or “BATCH.” If the package uses GS1 application identifiers, the numbers in parentheses tell you how to read the characters that follow. The <a href="https://ref.gs1.org/ai/">GS1 identifier directory</a> distinguishes three useful fields.</p>
+<dl><dt>(01) GTIN</dt><dd>Identifies the trade item. Many cartons can share this number.</dd>
+<dt>(10) Batch or lot</dt><dd>Copy the following value up to the next identifier. Keep any letters and leading zeros.</dd>
+<dt>(21) Serial number</dt><dd>Identifies an individual unit together with its GTIN. Keep it in a separate field.</dd></dl>
+<h2>Two cartons, one order</h2>
+<p>Suppose the cartons share a GTIN. One reads <code>(10)007B(21)412</code> and the other reads <code>(10)008B(21)413</code>. These are fictional examples. For the first carton, enter <strong>007B</strong> in the lot field. The second belongs to batch <strong>008B</strong>. A single order number cannot tell the two batches apart.</p>
+<h2>What if only the store SKU is visible?</h2>
+<p>Leave the lot unknown. A “10” buried inside an ordinary barcode number is no reason to split it there. If a loose pod and two open cartons are all you have, keep each carton’s code separate and say that the pod’s origin is uncertain. Ask the manufacturer to identify any unmarked stamp.</p>
+<p>For a different source of confusion, see <a href="/guides/pod-pack-size-and-volume">how to separate pack count from volume</a>.</p>
+<p><small>Sources checked <time datetime="2026-12-27">December 27, 2026</time>.</small></p>
+</main></body></html>
