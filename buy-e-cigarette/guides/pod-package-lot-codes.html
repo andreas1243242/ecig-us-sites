@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pod carton codes explained | Lot numbers and dates | Buy E-Cigarette</title>
-  <meta name="description" content="Decode GS1 lot, serial, production, packaging and expiry fields on pod cartons. See why a six-digit code alone cannot establish an expiration date.">
+  <meta name="description" content="Compare a printed GS1 DataMatrix label with scanner output. Learn where a variable-length lot ends, when a separator matters and how to preserve leading zeros.">
   <link rel="canonical" href="https://buy-e-cigarette.com/guides/pod-package-lot-codes">
   <link rel="stylesheet" href="/storefront.css">
 </head>
@@ -35,5 +35,13 @@
 <h2>What if only the store SKU is visible?</h2>
 <p>Leave the lot unknown. A “10” buried inside an ordinary barcode number is no reason to split it there. If a loose pod and two open cartons are all you have, keep each carton’s code separate and say that the pod’s origin is uncertain. Ask the manufacturer to identify any unmarked stamp.</p>
 <p>For a different source of confusion, see <a href="/guides/pod-pack-size-and-volume">how to separate pack count from volume</a>.</p>
-<p><small>Sources checked <time datetime="2026-12-28">December 28, 2026</time>.</small></p>
-</article></main></body></html>
+<h2 id="scan-separator">Why did the scanner add digits to my lot number?</h2>
+<p>Suppose the text beneath a GS1 DataMatrix on a carton includes <code>(10)00A21B(21)073</code>. A spreadsheet shows <code>1000A21B21073</code>. These are fictional excerpts. The lot itself contains the digits 21, so splitting at the first 21 would lose part of the batch code.</p>
+<ol>
+<li><strong>Start with the printed fields.</strong> Here the lot is <code>00A21B</code> and the serial is <code>073</code>. Store both as text to preserve the zeros.</li>
+<li><strong>Check the scanner export.</strong> Parentheses identify fields for a human reader. In this example a separator marks the end of the variable-length lot before the next field. A diagnostic display might show <code>1000A21B&lt;GS&gt;21073</code>, where <code>&lt;GS&gt;</code> represents one control character.</li>
+<li><strong>Check the order.</strong> A lot at the very end needs no trailing separator. If another field follows and the export lost its boundary, keep the original scan and compare it with the carton before entering a value.</li>
+</ol>
+<p>The <a href="https://www.gs1.org/sites/default/files/docs/barcodes/GS1_DataMatrix_Guideline.pdf">GS1 DataMatrix Guideline</a> illustrates how scanners transmit separators. If all you have is an unmarked string from a store, first check <a href="#lot-or-date">whether the label even identifies a GS1 field</a>.</p>
+<p><small>New section checked <time datetime="2026-12-31">December 31, 2026</time>.</small></p>
+</article></article></main></body></html>
