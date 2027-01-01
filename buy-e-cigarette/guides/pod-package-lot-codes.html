@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pod carton codes explained | Lot numbers and dates | Buy E-Cigarette</title>
-  <meta name="description" content="Compare a printed GS1 DataMatrix label with scanner output. Learn where a variable-length lot ends, when a separator matters and how to preserve leading zeros.">
+  <meta name="description" content="Read GS1 carton codes (240) and (241) alongside the batch number. Compare a replacement pod invoice with the box and keep the original lot intact.">
   <link rel="canonical" href="https://buy-e-cigarette.com/guides/pod-package-lot-codes">
   <link rel="stylesheet" href="/storefront.css">
 </head>
@@ -15,7 +15,7 @@
     <article>
       <h1>How to find a lot number on a pod carton</h1>
 <p>If a support form asks for a lot number, start with the carton in your hand. A product photo on a store page may show a different batch, even when the name and pack size match exactly.</p>
-<h2 id="lot-or-date">Can a six-digit lot number look like a date?</h2>
+<h2 id="customer-part-number">Why does the invoice match (241) instead of the lot?</h2><p>Imagine a replacement pod carton with three printed fields. The invoice says “Item 00482.” That number matches the box exactly, yet it still leaves the production batch unknown until you read the other fields.</p><dl><dt><code>(241)00482</code></dt><dd>Customer part number. A buyer can use this reference in its own ordering system. Keep both leading zeros. A matching invoice line helps trace the order.</dd><dt><code>(240)PX7</code></dt><dd>Additional product ID assigned by the manufacturer. A supplier asking for its own reference may recognize PX7 even if its records do not show 00482.</dd><dt><code>(10)B031</code></dt><dd>Batch or lot. This is the value to report when support requests the lot from this particular carton.</dd></dl><p>Now imagine the second carton in the shipment reads <code>(241)00482</code> and <code>(10)B032</code>. Record the two lots separately against the same invoice line. A photo of the first box would miss the second batch.</p><p>These examples use the <a href="https://ref.gs1.org/ai/">GS1 Application Identifier directory</a>. A bare store SKU without a prefix cannot establish that the seller used (241). If the disagreement is about how many pieces the invoice covers, check the <a href="/guides/pod-pack-size-and-volume#pack-gtin">packaging level</a> separately.</p><p><small>Sources checked <time datetime="2027-01-01">January 1, 2027</time>.</small></p><h2 id="lot-or-date">Can a six-digit lot number look like a date?</h2>
 <p>Yes. Imagine a carton marked <code>(10)260405(13)260408</code>. A store has entered April 5, 2026 in its expiration field. The first six digits look plausible as a date, but the prefix (10) assigns them to the lot. The only labeled date here is April 8, 2026, when the item was packaged.</p>
 <p>For labels using <a href="https://ref.gs1.org/ai/">GS1 application identifiers</a>, read the prefix before interpreting the digits. Here is how the same fictional value changes meaning.</p>
 <dl>
